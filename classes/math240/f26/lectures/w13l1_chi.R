@@ -19,4 +19,4 @@ for (i in 1:nrow(e)){
 x2 <- sum((o - e)^2 / e)
 
 # Find p-value
-pchisq(x2, (nrow(e) - 1) * (nrow(o) - 1), lower.tail = F)
+pchisq(x2, (nrow(e) - 1) * (ncol(e) - 1), lower.tail = F)
